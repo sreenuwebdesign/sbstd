@@ -38,10 +38,10 @@ export const AboutTemple: React.FC<AboutTempleProps> = ({ currentLang }) => {
           <div className="lg:col-span-5 relative">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-[#D4AF37]/40 group">
               <img
-                src="/images/temple-garbhagriha.svg"
-                alt="Sacred South Indian Temple Architecture"
+                src="/images/deity-moola-virat.jpg"
+                alt="Sri Sridevi Bhudevi Sametha Thirumalanadha Swamy Moola Virat"
                 referrerPolicy="no-referrer"
-                className="w-full h-[460px] object-cover transition-transform duration-700 group-hover:scale-105"
+                className="w-full h-[460px] object-cover object-top transition-transform duration-700 group-hover:scale-105"
                 loading="lazy"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#36080F]/90 via-[#36080F]/20 to-transparent" />
@@ -147,8 +147,8 @@ export const AboutTemple: React.FC<AboutTempleProps> = ({ currentLang }) => {
             <div className="rounded-xl overflow-hidden border border-[#D4AF37]/40 shadow bg-white group">
               <div className="h-36 overflow-hidden">
                 <img
-                  src="/images/temple-gopuram.svg"
-                  alt="Sri Rajagopuram"
+                  src="/images/temple-complex-aerial.jpg"
+                  alt="Sri Rajagopuram Temple Complex"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
@@ -166,8 +166,8 @@ export const AboutTemple: React.FC<AboutTempleProps> = ({ currentLang }) => {
             <div className="rounded-xl overflow-hidden border border-[#D4AF37]/40 shadow bg-white group">
               <div className="h-36 overflow-hidden">
                 <img
-                  src="/images/temple-garbhagriha.svg"
-                  alt="Garbhagriha Sanctum"
+                  src="/images/temple-sanctum-entrance.jpg"
+                  alt="Ananda Nilayam Sanctum Entrance"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
@@ -185,7 +185,7 @@ export const AboutTemple: React.FC<AboutTempleProps> = ({ currentLang }) => {
             <div className="rounded-xl overflow-hidden border border-[#D4AF37]/40 shadow bg-white group">
               <div className="h-36 overflow-hidden">
                 <img
-                  src="/images/temple-pushkarini.svg"
+                  src="/images/temple-pushkarini.jpg"
                   alt="Swami Pushkarini"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
@@ -204,8 +204,8 @@ export const AboutTemple: React.FC<AboutTempleProps> = ({ currentLang }) => {
             <div className="rounded-xl overflow-hidden border border-[#D4AF37]/40 shadow bg-white group">
               <div className="h-36 overflow-hidden">
                 <img
-                  src="/images/temple-mandapam.svg"
-                  alt="Ranga Mandapam"
+                  src="/images/temple-mandapam-view.jpg"
+                  alt="Ranga Mandapam and Prakaram Shrines"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />

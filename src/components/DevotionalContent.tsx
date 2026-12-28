@@ -49,7 +49,7 @@ export const DevotionalContent: React.FC<DevotionalContentProps> = ({ currentLan
           <div 
             className="absolute inset-0 bg-cover bg-right opacity-15 pointer-events-none"
             style={{
-              backgroundImage: `url('/images/temple-garbhagriha.svg')`
+              backgroundImage: `url('/images/temple-hilltop-view.jpg')`
             }}
           />
           <div className="absolute -right-8 -bottom-8 opacity-10 pointer-events-none">
@@ -80,10 +80,10 @@ export const DevotionalContent: React.FC<DevotionalContentProps> = ({ currentLan
             <div className="md:col-span-3 hidden md:flex justify-center">
               <div className="relative w-28 h-28 rounded-full p-1 bg-gradient-to-tr from-[#D4AF37] to-[#FFF2C6] shadow-xl">
                 <img
-                  src="/images/god-venkateswara.svg"
+                  src="/images/deity-yellow-garlands.jpg"
                   alt="Temple Sanctum Blessing"
                   referrerPolicy="no-referrer"
-                  className="w-full h-full rounded-full object-cover"
+                  className="w-full h-full rounded-full object-cover object-top"
                 />
               </div>
             </div>

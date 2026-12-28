@@ -62,10 +62,10 @@ export const DonationSection: React.FC<DonationSectionProps> = ({
             {/* Sacred Temple Darshan Mini Card */}
             <div className="mb-4 w-full max-w-xs rounded-2xl overflow-hidden border border-[#D4AF37]/50 shadow-xl bg-[#280408]/80 backdrop-blur-sm p-3 flex items-center gap-3">
               <img
-                src="/images/god-venkateswara.svg"
-                alt="Lord Venkateswara Swamy Blessings"
+                src="/images/deity-yellow-garlands.jpg"
+                alt="Sri Thirumalanadha Swamy Blessings"
                 referrerPolicy="no-referrer"
-                className="w-14 h-14 rounded-xl object-cover border border-[#FFE58F]/40 shrink-0"
+                className="w-14 h-14 rounded-xl object-cover object-top border border-[#FFE58F]/40 shrink-0"
               />
               <div className="text-left">
                 <span className="text-[10px] uppercase font-bold text-[#E5B839] tracking-wider">

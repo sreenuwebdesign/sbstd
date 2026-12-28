@@ -37,13 +37,13 @@ export const Hero: React.FC<HeroProps> = ({
         background: 'linear-gradient(135deg, #5b0b17 0%, var(--primary-red) 50%, #5b0b17 100%)',
       }}
     >
-      {/* Background Lord Sri Venkateswara Swamy Divine Sanctum Image */}
+      {/* Background Sri Tirumalanadha Swamy Temple Complex Aerial View */}
       <div 
         className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat pointer-events-none transition-opacity duration-700"
         style={{
-          backgroundImage: `url('/images/venkateswara-hero-bg.png')`,
-          filter: 'saturate(1.2) contrast(1.08)',
-          opacity: 0.50,
+          backgroundImage: `url('/images/temple-complex-aerial.jpg')`,
+          filter: 'saturate(1.15) contrast(1.06)',
+          opacity: 0.45,
         }}
       />
 

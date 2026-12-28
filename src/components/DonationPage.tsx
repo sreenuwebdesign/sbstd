@@ -134,7 +134,7 @@ export const DonationPage: React.FC<DonationPageProps> = ({
             currency: 'INR',
             name: currentLang === 'te' ? 'శ్రీ తిరుమలనాథ స్వామి దేవస్థానం' : 'Sri Tirumalanadha Swamy Devasthanam',
             description: `${selectedPurpose} - Sacred Offering`,
-            image: '/images/god-venkateswara.svg',
+            image: '/images/logo-new.png',
             order_id: orderId,
             prefill: {
               name: fullName.trim(),
@@ -398,10 +398,10 @@ export const DonationPage: React.FC<DonationPageProps> = ({
             <div className="lg:col-span-4 flex justify-center">
               <div className="relative rounded-2xl overflow-hidden border-2 border-[#FFE58F]/60 shadow-2xl max-w-[280px]">
                 <img
-                  src="/images/god-venkateswara.svg"
+                  src="/images/deity-moola-virat.jpg"
                   alt={`Sacred Deity ${TEMPLE_INFO.deityNameEn}`}
                   referrerPolicy="no-referrer"
-                  className="w-full h-64 object-cover"
+                  className="w-full h-64 object-cover object-top"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#200407] via-transparent to-transparent opacity-80" />
                 <div className="absolute bottom-3 inset-x-3 text-center text-xs text-[#FFE58F] font-serif-temple font-bold">
@@ -803,7 +803,7 @@ export const DonationPage: React.FC<DonationPageProps> = ({
                 {/* 1. Temple Seva */}
                 <div className="p-3 rounded-xl bg-[#FAF6EE] border border-[#E8DCC0] flex items-center gap-3">
                   <img
-                    src="/images/temple-gopuram.svg"
+                    src="/images/temple-sanctum-entrance.jpg"
                     alt="Temple Seva"
                     referrerPolicy="no-referrer"
                     className="w-12 h-12 rounded-lg object-cover shrink-0 border border-[#D4AF37]/50"
@@ -817,7 +817,7 @@ export const DonationPage: React.FC<DonationPageProps> = ({
                 {/* 2. Annadanam */}
                 <div className="p-3 rounded-xl bg-[#FAF6EE] border border-[#E8DCC0] flex items-center gap-3">
                   <img
-                    src="/images/annadanam-prasadam.svg"
+                    src="/images/temple-annadanam-bhavan.jpg"
                     alt="Annadanam"
                     referrerPolicy="no-referrer"
                     className="w-12 h-12 rounded-lg object-cover shrink-0 border border-[#D4AF37]/50"
@@ -831,7 +831,7 @@ export const DonationPage: React.FC<DonationPageProps> = ({
                 {/* 3. Spiritual Activities */}
                 <div className="p-3 rounded-xl bg-[#FAF6EE] border border-[#E8DCC0] flex items-center gap-3">
                   <img
-                    src="/images/pooja-abhishekam.svg"
+                    src="/images/ritual-kalasa-procession.jpg"
                     alt="Spiritual Activities"
                     referrerPolicy="no-referrer"
                     className="w-12 h-12 rounded-lg object-cover shrink-0 border border-[#D4AF37]/50"
@@ -845,7 +845,7 @@ export const DonationPage: React.FC<DonationPageProps> = ({
                 {/* 4. Festivals */}
                 <div className="p-3 rounded-xl bg-[#FAF6EE] border border-[#E8DCC0] flex items-center gap-3">
                   <img
-                    src="/images/festival-brahmotsavam.svg"
+                    src="/images/ritual-purna-kumbham.jpg"
                     alt="Brahmotsavam Festivals"
                     referrerPolicy="no-referrer"
                     className="w-12 h-12 rounded-lg object-cover shrink-0 border border-[#D4AF37]/50"

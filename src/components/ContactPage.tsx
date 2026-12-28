@@ -174,7 +174,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ currentLang, onSendMes
                 <div 
                   className="absolute inset-0 bg-cover bg-center opacity-75"
                   style={{
-                    backgroundImage: `url('/images/temple-gopuram.svg')`
+                    backgroundImage: `url('/images/temple-master-plan.jpg')`
                   }}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#2E070B]/85 via-black/20 to-transparent" />
